@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.irons_spellbooks.pyrium",
+  "ingredient": {
+    "tag": "c:ingots/pyrium"
+  },
+  "materialType": [
+    "metal"
+  ],
+  "paletteLocation": "irons_spellbooks:palettes/pyrium",
+  "quality": 3,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "amount": 0.05,
+      "operation": "add_value"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "irons_spellbooks:vigor"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "irons_spellbooks:guided"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": false,
+      "action": {
+        "type": "irons_jewelry:ignite",
+        "tickDuration": 40.0
+      }
+    }
+  }
+}

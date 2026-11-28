@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "pastel:bedrock_crossbow",
+    "pastel:malachite_crossbow",
+    "pastel:glass_crest_crossbow",
+    "minecraft:crossbow",
+    "minecraft:shield"
+  ]
+}

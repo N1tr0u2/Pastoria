@@ -1,0 +1,36 @@
+{
+  "descriptionId": "material.aces_tweaks.midnight_abberation",
+  "ingredient": {
+    "item": "pastel:midnight_aberration"
+  },
+  "materialType": [
+    "gem"
+  ],
+  "paletteLocation": "aces_tweaks:palettes/midnight_abberation_palette",
+  "quality": 0.9,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "aces_spell_utils:spell_res_penetration",
+      "amount": 0.15,
+      "operation": "add_value"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:regeneration"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": false,
+      "action": {
+        "type": "irons_jewelry:apply_damage",
+        "damageType": "pastel:midnight_solution",
+        "amount": {
+          "base": 3.0,
+          "scalar": 1
+        },
+        "sound": "pastel:midnight_aberration_crumbling"
+      }
+    }
+  }
+}

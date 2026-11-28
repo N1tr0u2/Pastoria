@@ -1,0 +1,45 @@
+{
+    "affix.aces_tweaks:armor/spell/abracadabra": "Invocing",
+    "affix.aces_tweaks:armor/spell/abracadabra.suffix": "of the Sorcerer",
+    
+    "affix.aces_tweaks:armor/spell/reaper": "Reaping",
+    "affix.aces_tweaks:armor/spell/reaper.suffix": "of the Reaper",
+
+    "affix.aces_tweaks:armor/spell/shulker_aspect": "Shulked",
+    "affix.aces_tweaks:armor/spell/shulker_aspect.suffix": "of the shulker",
+
+    "affix.aces_tweaks:magic_weapons/spell/necrosis": "Necrotizing",
+    "affix.aces_tweaks:magic_weapons/spell/necrosis.suffix": "of necrosis",
+    
+    "affix.aces_tweaks:magic_weapons/spell/dragons_fury": "Draconic",
+    "affix.aces_tweaks:magic_weapons/spell/dragons_fury.suffix": "of draconic fury",
+    
+    "affix.aces_tweaks:magic_weapons/spell/pale_flame": "Smoldering",
+    "affix.aces_tweaks:magic_weapons/spell/pale_flame.suffix": "of the pale flame",
+    
+    "affix.aces_tweaks:melee/spell/esoteric_edge": "Esoteric",
+    "affix.aces_tweaks:melee/spell/esoteric_edge.suffix": "of esotericism",
+
+    "affix.aces_tweaks:melee/spell/pale_flame": "Smoldering",
+    "affix.aces_tweaks:melee/spell/pale_flame.suffix": "of the pale flame",
+    
+    "material.aces_tweaks.azurite": "Azurite",
+    "material.aces_tweaks.malachite": "Malachite",
+    "material.aces_tweaks.midnight_chip": "Midnight Chip",
+    "material.aces_tweaks.bedrock_dust": "Bedrock",
+    "material.aces_tweaks.midnight_abberation": "Midnight Abberation",
+    "material.aces_tweaks.aether_vestiges": "Aether Vestiges",
+    "material.discerning_the_eldritch.vehemite": "Vehemite",
+    "material.discerning_the_eldritch.starmetal": "Starmetal",
+    
+    "item.dog.draconic_soul_fragment.cloaked": "Something Isn't Right",
+    "item.dog.cosmic_worm.cloaked": "Does a Mortal Fear Death?",
+    
+    "rarity.irons_spellbooks_rarity_cinderous.name": "Cinderous",
+    "rarity.discerning_the_eldritch_rarity_apothic.name": "Apothic",
+    "rarity.dungeonsdelight_monster.name": "Monstrous",
+    
+    "advancements.apotheosis.progression.ascent.criteria.kill_dead_king": "Slay the Dead King",
+    "advancements.apotheosis.progression.summit.criteria.kill_tyros": "Slay the Echo of Tyros",
+    "advancements.apotheosis.progression.summit.criteria.kill_last_of_deepslate": "Slay the Last of Deepslate"
+}

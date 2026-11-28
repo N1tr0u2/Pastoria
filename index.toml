@@ -6305,8 +6305,264 @@ file = "config/openloader/packs/35_Construction Sticks Grips.zip"
 hash = "e962147bf86449284b70fdf9bef826645f639dab0e3997f4e1aeb21d7c46bc41"
 
 [[files]]
-file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_.zip"
-hash = "f215c7c887e26219dccd7443faba067514e9af2a3cbe8c2ab80fafb421b3f4c9"
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/lang/en_us.json"
+hash = "1a86c60360c92b3f8c989b17adbe066996122d09f70aca19ef912c594e5e485d"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/aether_vestiges_palette.png"
+hash = "26e389c96e4587f2b1890310da274ed83755a94898a541cff153937880efc09c"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/azurite_palette.png"
+hash = "d40fdc224634350e32a35c3e85917de19b172348c60dee267c548bc09dfdbbcc"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/bedrock_dust_palette.png"
+hash = "e4cbf42c0faf9fb1cc08407ca42be83a229fc82e95b9c8dc4cf569ad7d9e71b4"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/bismuth_palette.png"
+hash = "9ef4d95fa1dc7c970e354285d6337ad8ee6e3c8d3c368accccbd0adbb0c5f01d"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/citrine_palette.png"
+hash = "81948e0846ca664f7396a9ac636777c9a507582966b0aafa5c85c2c345437090"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/dragon_bone_palette.png"
+hash = "4d8ac35958f63ce777db744a2bed31d25a814ff7cf4e30be689603c39051de09"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/malachite_palette.png"
+hash = "39684702e1bfff0f567aa70fee390a7bc3e633a7f7596a217e588bc0f8ff59b3"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/midnight_abberation_palette.png"
+hash = "044a50bb42defd5914264d81cf70af6d9ceca68d9c33c8b10a4e8fc75ffe9b51"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/midnight_chip_palette.png"
+hash = "28811bc4180f3281c7a40c497473e840e58598f70ec2b82ce8ee97add81752fc"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/moonstone_palette.png"
+hash = "6a9e259ae72aad5c4d9a36c76dcca3f563ae20e576ef240837f42362a130a129"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/neolith_palette.png"
+hash = "2a46148a54a80616fd5b3104f2441964d4ee74ef556759b35b872839141c057f"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/onyx_palette.png"
+hash = "f3355a96a3eea2eccef0ba304ee9f82ec33c897935e133439033ce387f91b32a"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/paltaeria_palette.png"
+hash = "ea6053fdc3974612a1aaa2f7f7eb13e1bfd6da3db4ca0351cb6c8f8e1d1a97d1"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/pyrite_palette.png"
+hash = "e6d872656582edea33e06b09908740c5b92494e9ffc70aa15aef2e505bb5ccb0"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/starmetal_palette.png"
+hash = "aef0e601ce3d9fb4b5f809525d05101a4ecb0c1dd86b1f4a2a79542a79a1fef0"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/storm_stone_palette.png"
+hash = "905206b896fea8560428b6d1607f27c1e53da5c9fb0c5200fdc67c838ac73adb"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/stratine_palette.png"
+hash = "595f60a5df9ad7a3d85e23a96c843b54ce79f4f014edbe5a45c3547824eb7987"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/topaz_palette.png"
+hash = "53b2aa60ea5190ff37c7796353dce95a203c470411d526c05483009fe4009c2b"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/assets/aces_tweaks/textures/palettes/vehemite_palette.png"
+hash = "cfe01dfd393cb28afd589d39e5e58f5e5b52dbd3ee6d6a482921914680734652"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/armor/spell/abracadabra.json"
+hash = "9365b77841f2ffa59c97ebbba351695fc9efc772c7a865b3edcc0b3f5579ff38"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/armor/spell/reaper.json"
+hash = "d7421bdfdfb5c3d53a39d71f2e314dc6f0f707a9f074268e1b5e9b1192288976"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/armor/spell/shulker_aspect.json"
+hash = "ef6c428ef8169026ec6d3833ad61d629e3d3c91251b8106fc49e583411559f55"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/magic_weapons/attributes/exuding.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/magic_weapons/spell/dragons_fury.json"
+hash = "4bb84b60592f2d30f6f05e387884ee1216ad511e85422c6a1e32f7074b932f8d"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/magic_weapons/spell/necrosis.json"
+hash = "7d9c613afee58d19e45377a28384c0f507b5fb4902a8cda698e7e01fedec106f"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/magic_weapons/spell/pale_flame.json"
+hash = "507925091cb379bc10781d7f3e01aa3c776cf917fefe32388e52e8a2b4cf065b"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/melee/spell/esoteric_edge.json"
+hash = "fdf7fd573329216fe120eaa05f0261a81a162213c87dd9017f3f882c3461513d"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/affixes/melee/spell/pale_flame.json"
+hash = "5aa97ce1d6a74ad64280364684bc19702faacff24b0c86a5526173846e4e91cc"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/curios/slots/necklace.json"
+hash = "8228f9da911a9405d1221acc7a090f53aba6d7bbac4dbf4bede5f69e21349a73"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/curios/slots/ring.json"
+hash = "24999d0a33cd8b641dc4e17f726682e3cacc4309c8c3f49a6f154f12ba4c9141"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/irons_jewelry/material/aether_vestiges.json"
+hash = "2485376fc8614b79524fbbf2dccc0b12dc82f6b9aed8d0c390e1d7449aecf30f"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/irons_jewelry/material/azurite.json"
+hash = "f5d812fcef062ee145da52304ed7f487bb53600e97c312a10bca4f56345da392"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/irons_jewelry/material/bedrock_dust.json"
+hash = "1964bfd9451cb688d50ba8d63f6ce3f04a9141beab6b9516b89c448a4f04d78d"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/irons_jewelry/material/malachite.json"
+hash = "5af5569a9a2510764b1cc1860f2718c4154b5021fb8d5171a542aea6c911ec01"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/irons_jewelry/material/midnight_abberation.json"
+hash = "bc464d769640c989133bfb8a8855e3aaeadf2f89704d2882ae284ea368118def"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/irons_jewelry/material/midnight_chip.json"
+hash = "53371bc1b55283fc8414cefb514294b65f3b3e9dc218f727fb31420be80281aa"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/tags/item/azurite.json"
+hash = "a482e2b6bf49f2d6a121c8caa1882d927ad21de3925aa8378f85b6c879b9b3f2"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/aces_tweaks/tags/item/malachite.json"
+hash = "b3245350b9e19d540db2c79939d921390b88759f831b1a739baac1c55b3875a5"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/advancement/progression/ascent.json"
+hash = "359bee83d1feb26a24c1933efb11fd33c1bde78be0313599b5e10115dd29e951"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/advancement/progression/frontier.json"
+hash = "1c13904338ad27cf23f0490b8566f4d73de4018cfb370eef3a6080d0505394ae"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/advancement/progression/haven.json"
+hash = "0fe85bed46419e570676d95d2d5e3a3474e4b509b39bb04281aae3a5ff93dfb5"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/advancement/progression/pinnacle.json"
+hash = "d456b49dc2bdc49178f7a9c6600e58619e3822dfce9b5154791a2b05a8499f62"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/advancement/progression/root.json"
+hash = "39742468b6c4896a810d3fd4f7a380fa1451b862a0e3d049f7f36854ecd5aa8e"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/advancement/progression/summit.json"
+hash = "8f566b2069de6fd1f29923666fceb3efc017775197ed407fdaa53faf4d44dc73"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apotheosis/data_maps/item/loot_category_overrides.json"
+hash = "9b291812f7fe39fdafbe8c99fd31eae24205f511bd75e08dd891d6e72c03e919"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apothic_enchanting/enchanting_stats/citrine_cluster.json"
+hash = "c01698c36c56a38dab3598050736730855f6eafa43dd93d506786819cd8b5136"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apothic_enchanting/enchanting_stats/moonstone_cluster.json"
+hash = "be2f187af946274a414f0050e39c606425ce1a9a82d807c985ed4921ae3e9fe8"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apothic_enchanting/enchanting_stats/onyx_cluster.json"
+hash = "64487ecce74cd3d58aa9622ed721d2322ea83bdd39ea6bc72b478da828d61192"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/apothic_enchanting/enchanting_stats/topaz_cluster.json"
+hash = "906e8883ce47815ba978c64566fc6eef43baf93b6bf8c1233c3d903300b1bf40"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/irons_jewelry/tags/irons_jewelry/material/jewelry_loot_blacklist.json"
+hash = "105bbbfe9b48bdb5679bf75524a1e01eaee6ff5a5fa17a74daff66b27c9c62fe"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/irons_spellbooks/irons_jewelry/material/pyrium.json"
+hash = "f12306342f12df2b40e3ecdb4e483ab2c0346f9b38b55fc7e252a4e695f931d7"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/irons_spellbooks/tags/block/spectral_hammer_mineable.json"
+hash = "b8607a85c7ddbc298b1baa3f1be431ea7611df68e1f52363f628a21d3124fbe6"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/irons_spellbooks/tags/item/imbue_whitelist.json"
+hash = "fb2a6cca20305761a9a2be813eb0f1a2c91ca96d9966a95440439fc4d5599bc8"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_book.json"
+hash = "96c47ee6265a6d8b79f65c5905520fc0d9048a41f229cb6c4c29990058586883"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_warlock_chestplate.json"
+hash = "73467bebed80d01d4f05bac3b9e2f506e458ff7adc4f72b4d0b1ab0fa0915f00"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_warlock_greaves.json"
+hash = "9d9bd72104e17b1ba477cf0eeac3a179c120a56cc357be1987b3ff395d6fa054"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_warlock_hat.json"
+hash = "d67cdead9e1afec84c4537dfeb82aa7e196c03b82fb4aac406f91f6bbbb9891b"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_warlock_helmet.json"
+hash = "4071a9776f36d692bf8e2583049da995948a630a6e1dd20a43c180b7bbd46cab"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_warlock_hood.json"
+hash = "7a3042175157275543d90c621dd94513100a976b0ded1f82c36b0ac11cebd8cb"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/bedrock_warlock_leggings.json"
+hash = "56129931584e6ff2e5b4d879993e67e346f9704e137c8c16815a20317e3b6fd8"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/bedrock/inquisitors_gauntlet.json"
+hash = "88e0efedaa7dc0182dbb3685b6984e2c4a08e0234bd6739d93125138dd9d1ff9"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/data/magic_of_color/recipe/fusion_shrine/malachite/praetors_gauntlet.json"
+hash = "6d9b321f24582398a20df616b59ad31d6053a75b6aa59ffee02da04f364ca601"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/pack.mcmeta"
+hash = "a520767c4e3798077fa9dcf23b4d126264f5a821170f0f1df688deb1e134968e"
+
+[[files]]
+file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip_/tmp.txt"
+hash = "1ee36a7d13c4c0925aefcee9f99b926531db9b90cd0ebaf8f42aba0587e6f955"
 
 [[files]]
 file = "config/openloader/packs/entity_killer/data/required.document"

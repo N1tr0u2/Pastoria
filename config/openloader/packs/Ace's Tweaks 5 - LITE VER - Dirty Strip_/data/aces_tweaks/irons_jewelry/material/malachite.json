@@ -1,0 +1,37 @@
+{
+  "descriptionId": "material.aces_tweaks.malachite",
+  "ingredient": {
+    "tag": "aces_tweaks:malachite"
+  },
+  "materialType": [
+    "gem"
+  ],
+  "paletteLocation": "aces_tweaks:palettes/malachite_palette",
+  "quality": 0.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "aces_spell_utils:evasive",
+      "amount": 0.1,
+      "operation": "add_value"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:regeneration"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": true,
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "duration": 60,
+        "amplifier": {
+          "base": 0,
+          "scalar": 1,
+          "max": 2
+        },
+        "effect": "minecraft:resistance"
+      }
+    }
+  }
+}

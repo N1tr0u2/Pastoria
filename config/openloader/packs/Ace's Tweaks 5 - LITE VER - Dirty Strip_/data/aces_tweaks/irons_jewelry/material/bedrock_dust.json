@@ -1,0 +1,37 @@
+{
+  "descriptionId": "material.aces_tweaks.bedrock_dust",
+  "ingredient": {
+    "item": "pastel:bedrock_dust"
+  },
+  "materialType": [
+    "metal"
+  ],
+  "paletteLocation": "aces_tweaks:palettes/bedrock_dust_palette",
+  "quality": 3.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "irons_spellbooks:spell_power",
+      "amount": 0.05,
+      "operation": "add_multiplied_total"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "pastel:lightweight"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "pastel:density"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": false,
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "duration": 60,
+        "amplifier": {
+          "base": 0,
+          "scalar": 1,
+          "max": 2
+        },
+        "effect": "pastel:magic_annulation"
+        }
+    }
+  }
+}

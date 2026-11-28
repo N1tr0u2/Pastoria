@@ -1,0 +1,43 @@
+{
+  "descriptionId": "material.aces_tweaks.midnight_chip",
+  "ingredient": {
+    "item": "pastel:midnight_chip"
+  },
+  "materialType": [
+    "gem"
+  ],
+  "paletteLocation": "aces_tweaks:palettes/midnight_chip_palette",
+  "quality": 0.7,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "aces_spell_utils:spell_res_penetration",
+      "amount": 0.1,
+      "operation": "add_value"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:regeneration"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": false,
+      "action": {
+        "type": "irons_jewelry:create_items",
+        "item": "pastel:midnight_chip",
+        "chance": {
+          "base": 0.05,
+          "scalar": 0.05,
+          "min": 0.01,
+          "max": 1
+        },
+        "minCount": 1,
+        "maxCount": {
+          "base": 4,
+          "scalar": 2
+        },
+        "sound": "irons_jewelry:action.create_items.emeralds"
+      }
+    }
+  }
+}

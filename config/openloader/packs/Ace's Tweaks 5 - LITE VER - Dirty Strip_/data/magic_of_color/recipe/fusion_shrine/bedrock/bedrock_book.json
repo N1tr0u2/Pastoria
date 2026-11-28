@@ -1,0 +1,56 @@
+{
+  "type": "pastel:fusion_shrine",
+  "group": "bedrock_armor",
+  "time": 1200,
+  "experience": 16.0,
+  "fluid": {
+    "fluid": "pastel:midnight_solution"
+  },
+  "copy_components": true,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "irons_spellbooks:netherite_spell_book"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "pastel:bedrock_dust"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "pastel:black_pigment"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "pastel:onyx_powder"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "pastel:stratine_fragments"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "irons_spellbooks:magic_cloth"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "magic_of_color:bedrock_book"
+  },
+  "required_advancement": "pastel:unlocks/equipment/bedrock_tools",
+  "start_crafting_effect": "nothing",
+  "during_crafting_effects": [],
+  "finish_crafting_effect": "single_visual_explosion_on_shrine"
+}

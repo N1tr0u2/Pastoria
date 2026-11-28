@@ -1,0 +1,35 @@
+{
+  "descriptionId": "material.aces_tweaks.azurite",
+  "ingredient": {
+    "tag": "aces_tweaks:azurite"
+  },
+  "materialType": [
+    "gem"
+  ],
+  "paletteLocation": "aces_tweaks:palettes/azurite_palette",
+  "quality": 0.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "pastel:mental_presence",
+      "amount": 1,
+      "operation": "add_value"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:regeneration"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": false,
+      "action": {
+        "type": "irons_jewelry:apply_damage",
+        "damageType": "minecraft:magic",
+        "amount": {
+          "base": 3.0,
+          "scalar": 1
+        }
+      }
+    }
+  }
+}
