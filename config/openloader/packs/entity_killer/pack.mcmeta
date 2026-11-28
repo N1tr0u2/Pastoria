@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Entity killer",
+    "pack_format": 48
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "magic_realms",
+        "path": "neoforge/biome_modifier/endermage"
+      }
+    ]
+  }
+}

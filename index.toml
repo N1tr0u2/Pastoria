@@ -6309,6 +6309,14 @@ file = "config/openloader/packs/Ace's Tweaks 5 - LITE VER - Dirty Strip.rar"
 hash = "cd010273eca148f9df135a6ba4d862c8358c3cff016d122b7d3c9deb61caa51c"
 
 [[files]]
+file = "config/openloader/packs/entity_killer/data/required.document"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/packs/entity_killer/pack.mcmeta"
+hash = "ca06f0619d090f39a3f80b6db4b859a2d391b9048dce40a156abff671f89240c"
+
+[[files]]
 file = "config/openloader/packs/painstel.zip"
 hash = "ef9185b9521f0921280eba80b7ba5d1789a3015401f538173b7c5d45f351b749"
 
@@ -7478,7 +7486,7 @@ hash = "52908e6b607acb0132818d29fd7c2fcaf02dbc8b743c509400db8f65f1e00eb1"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
-hash = "15c887868f49ecd06f43c62a6a98fcc1503908470f317f5a257cead14b1c4d38"
+hash = "aa55ddb9c3c3b64b770ecb6b6340405a72dd20e913cbbae19c495d74ab1691e6"
 
 [[files]]
 file = "config/vinery.toml"
