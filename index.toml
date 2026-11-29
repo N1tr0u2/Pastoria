@@ -21795,7 +21795,7 @@ metafile = true
 
 [[files]]
 file = "mods/excessive-utilities.pw.toml"
-hash = "bff99a61e2a7a4b22f39f37df0b4bc3329357f00c5036084d306987e147dec38"
+hash = "81f5fb487c7675b5be4af1ed90bcd784625d302700a2fe04edae519c0a7781bb"
 metafile = true
 
 [[files]]
@@ -23271,6 +23271,11 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "c4fe41c225f3f13a6d9a399fab2f5e27ee5e146db2619559c2c4635e710178e2"
+metafile = true
+
+[[files]]
+file = "mods/vics-point-blank.pw.toml"
+hash = "a7541495700ef058dcd41c2a82d904afeb97678777e6bef6a08dc55851abd5da"
 metafile = true
 
 [[files]]
