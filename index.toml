@@ -6598,7 +6598,7 @@ hash = "819942483588da4af784343699df404b1a6b9e2db4f41facfc109b0e8e50395c"
 
 [[files]]
 file = "config/pastel.json5"
-hash = "823bd09a14c9476be579b15ad2ec02736604fbfd327c13c1705129f63fc41f3a"
+hash = "7403e33af7672b60557ff1a569e5d257373626a3cb91ae783d30b6112dbc602d"
 
 [[files]]
 file = "config/patchouli-client.toml"
