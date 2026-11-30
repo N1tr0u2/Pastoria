@@ -23264,6 +23264,11 @@ hash = "bc642da40d4bcbb25b82f2c11b3b43bf4ba0f56cee66f1db57e034b67035e5af"
 metafile = true
 
 [[files]]
+file = "mods/unusual-furniture.pw.toml"
+hash = "b9e007af8471a28b3fcf80bbd4d29f26294dc7f49f3fbccce488399f079145ac"
+metafile = true
+
+[[files]]
 file = "mods/utilitarian.pw.toml"
 hash = "2efb7a5a60d1f20fbc3e16c2873f3537d1710c63c0fdac646fd38e8a567d9ad2"
 metafile = true
