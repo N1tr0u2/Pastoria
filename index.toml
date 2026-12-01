@@ -21459,6 +21459,11 @@ hash = "c0659c56644c891d41181e103724b161b58c0e61ffdae11eb40493acb38ecaa4"
 metafile = true
 
 [[files]]
+file = "mods/configurable.pw.toml"
+hash = "e1bc8fc5a4b9576289665ebdd4f9bb5ee0c582c73e5da80bcea97465156e3105"
+metafile = true
+
+[[files]]
 file = "mods/construction-sticks.pw.toml"
 hash = "974c30deb53afbb5ce9833d641b34e3fc60310ea0f6a801f7bc0cf93a11bfd06"
 metafile = true
@@ -22661,6 +22666,11 @@ metafile = true
 [[files]]
 file = "mods/neovitae.pw.toml"
 hash = "fc25f621b32e907a4836cd80409d7080253488dfe3fae32e01c8aaff63dbd8dc"
+metafile = true
+
+[[files]]
+file = "mods/neruina.pw.toml"
+hash = "44712bc049291758d2d7b7bd1de5ef72b528ddc5c0dab50745d9c2a32951e4db"
 metafile = true
 
 [[files]]
