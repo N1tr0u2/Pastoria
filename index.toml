@@ -22124,6 +22124,11 @@ hash = "10c486256b196c707a71db2fc223381bc6a0a78fa0224e75d979f7e971ce9856"
 metafile = true
 
 [[files]]
+file = "mods/integrated-nbt.pw.toml"
+hash = "0226a8de4fceeb92f088a113fa4c3eec252d2076655ace77cff7203e29abf8d5"
+metafile = true
+
+[[files]]
 file = "mods/integrated-scripting.pw.toml"
 hash = "0038f07da81dbea1f447875770366e2c03f58f471b852c38dc921bc616a66ea0"
 metafile = true
