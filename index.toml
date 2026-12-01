@@ -6665,6 +6665,14 @@ file = "config/pneumaticcraft/thirdparty.cfg"
 hash = "4e3ed4a8d64f2d39246e9864384f0c7828e86307d5fc454b2bf70caf7cc0eee2"
 
 [[files]]
+file = "config/pointblank-common.toml"
+hash = "d790f2d65cfab6d75da5a5fc05b4e9c92d9e2e967b57f70b4a1870f748fff583"
+
+[[files]]
+file = "config/pointblank-items.toml"
+hash = "07d1317d7abaf69970ae09712a01ad57eaa7d3218215499981ed40016d9f4918"
+
+[[files]]
 file = "config/polylib.json"
 hash = "173d1c66d5a844fa1c6922a265d54e435adb641530754a58a9469d68613a9acc"
 
