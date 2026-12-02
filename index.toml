@@ -6577,6 +6577,26 @@ file = "config/openloader/packs/painstel.zip"
 hash = "ef9185b9521f0921280eba80b7ba5d1789a3015401f538173b7c5d45f351b749"
 
 [[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/blood_moon_sky_light_color.json"
+hash = "e914d94d94d019a3b01fe9d7b72a5279f58962f08040c5deda2b430b90107f03"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/blue_moon_sky_light_color.json"
+hash = "c14e84eb7e0d6bb1b70496262e3cfd9a89cc60d4c3703a1ffd6abb655f70c9b8"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/harvest_moon_sky_light_color.json"
+hash = "c14e84eb7e0d6bb1b70496262e3cfd9a89cc60d4c3703a1ffd6abb655f70c9b8"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/super_blood_moon_sky_light_color.json"
+hash = "e914d94d94d019a3b01fe9d7b72a5279f58962f08040c5deda2b430b90107f03"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/pack.mcmeta"
+hash = "516baa94681582ce85a3c8f8328197561a2de431a687ca5465235cb1dac7bb02"
+
+[[files]]
 file = "config/overflowingbars-client.toml"
 hash = "f32cb54a99b0f143fe0db5b5664a8df7bff668c8d4291267f2ce8873da7f4439"
 
