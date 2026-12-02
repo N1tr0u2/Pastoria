@@ -1,0 +1,328 @@
+[
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:oak_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:oak_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:dark_oak_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:dark_oak_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:birch_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:birch_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:acacia_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:acacia_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:cherry_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:cherry_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:jungle_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:jungle_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:spruce_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:spruce_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [
+      "minecraft:mangrove_roots",
+      "minecraft:muddy_mangrove_roots"
+    ],
+    "logTags": [
+      "minecraft:mangrove_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:mangrove_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "minecraft:oak_logs"
+    ],
+    "leafBlocks": [
+      "minecraft:azalea_leaves",
+      "minecraft:flowering_azalea_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "eternal_starlight:lunar_logs"
+    ],
+    "leafBlocks": [
+      "eternal_starlight:lunar_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "eternal_starlight:northland_logs"
+    ],
+    "leafBlocks": [
+      "eternal_starlight:northland_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [
+	"eternal_starlight:banyin_roots",
+	"eternal_starlight:muddy_banyin_roots"
+	],
+    "logTags": [
+      "eternal_starlight:banyin_logs"
+    ],
+    "leafBlocks": [
+      "eternal_starlight:banyin_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "eternal_starlight:scarlet_logs"
+    ],
+    "leafBlocks": [
+      "eternal_starlight:scarlet_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "eternal_starlight:torreya_logs"
+    ],
+    "leafBlocks": [
+      "eternal_starlight:torreya_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "eternal_starlight:jinglestem_logs"
+    ],
+    "leafBlocks": [],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "eternal_starlight:cradlewood_logs"
+    ],
+    "leafBlocks": [
+      "eternal_starlight:cradlewood_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:cyan_logs"
+    ],
+    "leafBlocks": [
+      "pastel:cyan_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:light_blue_logs"
+    ],
+    "leafBlocks": [
+      "pastel:light_blue_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:blue_logs"
+    ],
+    "leafBlocks": [
+      "pastel:blue_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:purple_logs"
+    ],
+    "leafBlocks": [
+      "pastel:purple_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:magenta_logs"
+    ],
+    "leafBlocks": [
+      "pastel:magenta_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:pink_logs"
+    ],
+    "leafBlocks": [
+      "pastel:pink_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:orange_logs"
+    ],
+    "leafBlocks": [
+      "pastel:orange_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:yellow_logs"
+    ],
+    "leafBlocks": [
+      "pastel:yellow_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:lime_logs"
+    ],
+    "leafBlocks": [
+      "pastel:lime_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:green_logs"
+    ],
+    "leafBlocks": [
+      "pastel:green_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:brown_logs"
+    ],
+    "leafBlocks": [
+      "pastel:brown_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:black_logs"
+    ],
+    "leafBlocks": [
+      "pastel:black_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:gray_logs"
+    ],
+    "leafBlocks": [
+      "pastel:gray_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:light_gray_logs"
+    ],
+    "leafBlocks": [
+      "pastel:light_gray_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:white_logs"
+    ],
+    "leafBlocks": [
+      "pastel:white_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+    "logBlocks": [],
+    "logTags": [
+      "pastel:weeping_gala_logs"
+    ],
+    "leafBlocks": [
+      "pastel:weeping_gala_leaves"
+    ],
+    "leafTags": []
+  },
+  {
+]
