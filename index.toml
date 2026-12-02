@@ -1765,6 +1765,22 @@ file = "config/arts_and_crafts-common.toml"
 hash = "d56a088efd19ff6fc114381c22f11dd67cbee07b65376af37abc7c8facfc5321"
 
 [[files]]
+file = "config/astralsorcery/amulet_enchantments.json"
+hash = "b683a273895d345844d805a0f1a2a01ad8f99246c262e7e620d3584949989afa"
+
+[[files]]
+file = "config/astralsorcery/known_trees.json"
+hash = "22691ed3da62e2e6aac85e082303c701a35fe317d78fd4e56398fa264795638b"
+
+[[files]]
+file = "config/astralsorcery/perk_gem_modifiers.json"
+hash = "bc3a67dce4bddf078d77a386611355dda6fc1aebcf72f41458ccd44098bd1434"
+
+[[files]]
+file = "config/astralsorcery/tile_manipulation_blacklist.json"
+hash = "992a99149b5e2a13e1f681dbefc5e9acd37e67f1c76917ce9e29f12a2cc3450e"
+
+[[files]]
 file = "config/asynclogger.toml"
 hash = "e0804713763b355f2d434ae1c930dd9fe5e720db313ca68fad3ea32c208b1d59"
 
