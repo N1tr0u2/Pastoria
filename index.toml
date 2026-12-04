@@ -6610,7 +6610,7 @@ hash = "e914d94d94d019a3b01fe9d7b72a5279f58962f08040c5deda2b430b90107f03"
 
 [[files]]
 file = "config/openloader/packs/pastoria_tweaks/data/eutrans/recipe/trans_eu.json"
-hash = "1ae84cbf68e6657c5ba075f25e12f28258cbd4b1802e40db023b066c60d8bd1d"
+hash = "906710d49a2e35a95d4fb28123338017b2acd97cc7308c14ffef31f446dbe2a4"
 
 [[files]]
 file = "config/openloader/packs/pastoria_tweaks/pack.mcmeta"

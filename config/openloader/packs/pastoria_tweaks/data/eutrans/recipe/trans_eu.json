@@ -2,8 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "C": { "tag": "#c:fe_cables" },
-    "H": { "tag": "#craftoria:hulls/advanced" }
+    "C": { "tag": "c:fe_cables" },
+    "H": { "tag": "craftoria:hulls/advanced" }
   },
   "pattern": [
     "CC ",
