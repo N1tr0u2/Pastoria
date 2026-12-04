@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": { "tag": "#c:fe_cables" },
+    "H": { "tag": "#craftoria:hulls/advanced" }
+  },
+  "pattern": [
+    "CC ",
+    " HC",
+    "CC "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mi_tweaks:eu_transformer"
+  }
+}

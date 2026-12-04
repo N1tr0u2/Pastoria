@@ -5742,7 +5742,7 @@ hash = "cdd2919316064e2bab0ef1861b7c3b86fcc66a91ff5ecdc8decc7ebf82e7a62f"
 
 [[files]]
 file = "config/justdirethings-server.toml"
-hash = "bdceb2d3fb59f51c67fffa9129c5c3cceb52124e88712b1c8c24f7acbe4233d9"
+hash = "ec90792ea2d48b7fd4488818459416018aacbca79f1abb969b462784b78f011f"
 
 [[files]]
 file = "config/justenoughbreeding-offsets.json"
@@ -5974,7 +5974,7 @@ hash = "bb829577877b662f655fd045db1796270ea784c64fda49f9772e30576de52ff7"
 
 [[files]]
 file = "config/mi_tweaks-startup.toml"
-hash = "3d6e364b32802ef0d4db78b3a13043783628fbbdb267f4244598f275a9ca478d"
+hash = "6b650039656a1921f7929957426bf8fb783a7de7a5e1e3e4d03fc20f22cdefb5"
 
 [[files]]
 file = "config/midnightlib.json"
@@ -5998,7 +5998,7 @@ hash = "34bfcd66fa76b48bf1b7ee30cb9fdf00ce1261da66e334f1b341ac7d8c80ccc2"
 
 [[files]]
 file = "config/modern_industrialization-server.toml"
-hash = "4db8390cb24ac4fed44c31aeec2c72eb94179ad19d24de94f8b535e5e27166eb"
+hash = "20fe532422000cabb2a75a73e17b734f07a139bc5933c0e443178939bf5924bb"
 
 [[files]]
 file = "config/modern_industrialization-startup.toml"
@@ -6607,6 +6607,10 @@ hash = "c14e84eb7e0d6bb1b70496262e3cfd9a89cc60d4c3703a1ffd6abb655f70c9b8"
 [[files]]
 file = "config/openloader/packs/pastoria_tweaks/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/super_blood_moon_sky_light_color.json"
 hash = "e914d94d94d019a3b01fe9d7b72a5279f58962f08040c5deda2b430b90107f03"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/eutrans/recipe/trans_eu.json"
+hash = "1ae84cbf68e6657c5ba075f25e12f28258cbd4b1802e40db023b066c60d8bd1d"
 
 [[files]]
 file = "config/openloader/packs/pastoria_tweaks/pack.mcmeta"
@@ -20902,7 +20906,7 @@ hash = "e2113465a5f0193533125535dfbf6814e0cc097234b493ffa3dbae085c1e82b0"
 
 [[files]]
 file = "kubejs/server_scripts/removals.js"
-hash = "035ebd4f30b8825df97d7e8b7da2475ddc45605e404560163390f0c29a28f57a"
+hash = "8218877a1de02bd09b9eacdf3f45db1b96d7827c1f083ce6171b286a1d21c730"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
