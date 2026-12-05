@@ -6613,6 +6613,18 @@ file = "config/openloader/packs/pastoria_tweaks/data/eutrans/recipe/trans_eu.jso
 hash = "906710d49a2e35a95d4fb28123338017b2acd97cc7308c14ffef31f446dbe2a4"
 
 [[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/mekanism/loot_table/blocks/silver_ore.json"
+hash = "53eeee09f63cfbc7d1fd8f0f1259bca1326b797b868d4a90d324fe063c2905ef"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/minecraft/tags/block/mineable/pickaxe.json"
+hash = "787613869ca436f5c249dcb73081df261ffab8b211febf3b6c68ea65867a869c"
+
+[[files]]
+file = "config/openloader/packs/pastoria_tweaks/data/minecraft/tags/block/needs_iron_tool.json"
+hash = "787613869ca436f5c249dcb73081df261ffab8b211febf3b6c68ea65867a869c"
+
+[[files]]
 file = "config/openloader/packs/pastoria_tweaks/pack.mcmeta"
 hash = "516baa94681582ce85a3c8f8328197561a2de431a687ca5465235cb1dac7bb02"
 
