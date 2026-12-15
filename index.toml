@@ -22234,6 +22234,11 @@ hash = "00bc7b71f2499e259c1358d5d7baaff625cf688bc1bd6a2ee23522139d40cb49"
 metafile = true
 
 [[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "fd0273303acae4072f8ddc88089c270bd0c550c85d57a263395ba79b05503f6f"
+metafile = true
+
+[[files]]
 file = "mods/irons-jewelry.pw.toml"
 hash = "37fe38166b00750a5ea83646f6c1c990767c5fbc58ded16f7e46293e68706083"
 metafile = true
@@ -23169,6 +23174,11 @@ hash = "3978e88dcc1e854188871d74648bac5f1815a631508120f19d7a310e6106f91f"
 metafile = true
 
 [[files]]
+file = "mods/spellslinger.pw.toml"
+hash = "e2c243bf4c1fcbadb5316d53940329ec45204596673b00d1d83597b5c69bf32e"
+metafile = true
+
+[[files]]
 file = "mods/spice-of-life-carrot-edition.pw.toml"
 hash = "0752505fb5761527e76667d894aafa47f6e61232f0edb7282e61ffadaffc6d19"
 metafile = true
@@ -23351,11 +23361,6 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "c4fe41c225f3f13a6d9a399fab2f5e27ee5e146db2619559c2c4635e710178e2"
-metafile = true
-
-[[files]]
-file = "mods/vics-point-blank.pw.toml"
-hash = "a7541495700ef058dcd41c2a82d904afeb97678777e6bef6a08dc55851abd5da"
 metafile = true
 
 [[files]]

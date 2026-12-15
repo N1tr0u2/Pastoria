@@ -1,0 +1,13 @@
+name = "Spellslinger"
+filename = "spellslinger-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "412407d1ac0d7eccc89cd2d59f847f975823801e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9334730
+project-id = 1732733
